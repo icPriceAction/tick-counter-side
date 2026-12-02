@@ -14,9 +14,9 @@ A specialized Indicator engineered for Price Action day trading. It shows the li
 
 Watch the complete breakdown of parameters, price action context, and chart examples on YouTube:
 
-[![Watch the Video](assets/preview.png)](https://youtube.com/@icPriceAction)
+[![Watch the Video](assets/preview.png)](https://youtu.be/F5U9CNXgo3w)
 
-> **[▶ Click here to watch the full YouTube walkthrough](https://youtube.com/@icPriceAction)**
+> **[▶ Click here to watch the full YouTube walkthrough](https://youtu.be/F5U9CNXgo3w)**
 
 ---
 
